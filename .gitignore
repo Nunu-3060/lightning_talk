@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 prompt.md
 result.md
+url.txt
+*.webm
