@@ -74,7 +74,7 @@
   * marp の設定
     * theme: gaia
     * class: invert
-    * header: yyyy/mm/dd 形式で今日の日付
+    * header: yyyy/mm/dd 形式で今日の日付を仮置きとする。
     * footer: 無し
     * ページ番号あり
   * 体裁
