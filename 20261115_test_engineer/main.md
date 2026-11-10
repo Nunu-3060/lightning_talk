@@ -2,7 +2,7 @@
 marp: true
 theme: gaia
 class: invert
-header: '2026/11/05'
+header: '2026/11/15 IT エンジニア キャリア相談・雑談集会'
 paginate: true
 style: |
   section {
